@@ -79,7 +79,7 @@ params:
 
   # Open Graph / Social Media
   images:
-    - /images/logo-big-blue.png
+    - /images/social-preview.png
   
   # Author information (for structured data)
   author:
